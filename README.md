@@ -6,6 +6,17 @@ Chapel on the Go provides ready-to-share devotionals, prayers and Bible studies 
 
 Chapel on the Go is a ministry of **Champions Unleashed**.
 
+## Local preview
+
+The site is a single static `index.html` with no build step. Serve the repo root and open it in a
+browser:
+
+```
+python3 -m http.server 8000
+```
+
+Then visit http://localhost:8000/.
+
 ---
 
 © Champions Unleashed. All rights reserved.
