@@ -23,6 +23,17 @@ Champions Unleashed).
 - Forms don't post anywhere. They build a `mailto:` link to that address plus a copyable text
   block. There is no backend and no file upload.
 
+## Referral links from Champions Unleashed
+
+- `?referrer=<url or host>` shows a floating "← Back to Champions Unleashed" button (`#back-cu`,
+  bottom-left) that links to that URL. Example:
+  `https://chapelonthego.org/?referrer=https%3A%2F%2Fchampionsunleashed.org%2Fministries#players`.
+- Only `championsunleashed.org` and `www.championsunleashed.org` are accepted (always rewritten
+  to https). Anything else is ignored so the button can't become an open redirect.
+- `&refer_back=false` suppresses the button.
+- The query string must come before the `#hash`. It survives hash navigation, so the button stays
+  up while the visitor browses.
+
 ## Deploy
 
 - GitHub Pages serves `main` from the repo root. `CNAME` → `chapelonthego.org`; don't remove it.
