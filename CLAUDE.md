@@ -9,8 +9,8 @@ Champions Unleashed).
   images inlined as base64 `data:` URIs). No framework, no build step, no `package.json`.
 - External requests: Google Fonts only (Bebas Neue, Cormorant Garamond, Poppins). Keep it that way.
 - Multi-page feel comes from hash routing: each `<main data-page="…">` is a page and the script
-  shows the one that matches `location.hash` (`#home`, `#players`, `#coaches`, `#partners`,
-  `#podcast`, `#plans`, `#request`).
+  shows the one that matches `location.hash` (`#home`, `#mission`, `#how-it-works`,
+  `#players`, `#coaches`, `#partners`, `#talks`, `#plans`, `#request`).
 - Pages and form results are toggled with the `hidden` attribute, so the
   `[hidden]{display:none!important}` rule at the top of the stylesheet is load-bearing.
 - The `:root` safe-area padding and `viewport-fit=cover` work together with the sticky nav's
